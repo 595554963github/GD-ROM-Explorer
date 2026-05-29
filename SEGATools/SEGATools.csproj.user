@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="SEGATools.Audio\AudioConversionSettingsViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Audio\Raw2WavConverter.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Binary\BinaryPatcher.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Disc\DiscExtractor.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Disc\DiscFormatProvider.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Disc\DiscOpener.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Disc\DiscSectorEncoder.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Encrypt\DesEncryptDecryptTool.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.GDEmu\GDEmuConverter.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Graphics\MRImageViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Scanner\FileScanner.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Security\InitialProgramGeneralSettingsViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Security\InitialProgramImagesViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Security\InitialProgramLibraryReferences.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Security\InitialProgramPeripheralsViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.Security\InitialProgramTocViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SEGATools.UserProcess\UserProcessBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

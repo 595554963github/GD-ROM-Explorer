@@ -1,0 +1,3 @@
+namespace SEGATools.UserProcess;
+
+public delegate void AsyncOperationProgressChangedEventHandler(UserProcessProgressChangedEventArgs e);

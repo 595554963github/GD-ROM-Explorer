@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="LibRefColumnVersion" xml:space="preserve"><value>版本</value></data>
+  <data name="LibRefColumnName" xml:space="preserve"><value>库名称</value></data>
+  <data name="MRIpImageSegaTM" xml:space="preserve"><value>世嘉商标图像</value></data>
+  <data name="TocColumnName" xml:space="preserve"><value>轨道</value></data>
+  <data name="TocColumnSize" xml:space="preserve"><value>大小</value></data>
+  <data name="TocColumnStart" xml:space="preserve"><value>开始逻辑块地址</value></data>
+  <data name="LibRefNoLibFound" xml:space="preserve"><value>未找到库</value></data>
+  <data name="TocHint" xml:space="preserve"><value>初始程序文件中的轨道:{0}</value></data>
+  <data name="MRImageNoImageMessage" xml:space="preserve"><value>未找到MR图像!</value></data>
+  <data name="DiscFormatProviderAllExtensions" xml:space="preserve"><value>所有支持的镜像文件</value></data>
+  <data name="LibRefNumberSingle" xml:space="preserve"><value>1个库</value></data>
+  <data name="TocColumnSizeInBytes" xml:space="preserve"><value>大小(字节)</value></data>
+  <data name="LibRefHint" xml:space="preserve"><value>初始程序文件使用的库:{0}</value></data>
+  <data name="SfdMRImageTitle" xml:space="preserve"><value>另存MR图像为...</value></data>
+  <data name="TocTrackNumberSingle" xml:space="preserve"><value>1条轨道</value></data>
+  <data name="TocColumnEnd" xml:space="preserve"><value>结束逻辑块地址</value></data>
+  <data name="TocNoTrackFound" xml:space="preserve"><value>未找到轨道</value></data>
+  <data name="MRIpImageSegaCustomBranding" xml:space="preserve"><value>世嘉自定义品牌图像</value></data>
+  <data name="MRIpImageSegaLicense" xml:space="preserve"><value>世嘉许可证图像</value></data>
+  <data name="TocColumnDataType" xml:space="preserve"><value>类型</value></data>
+  <data name="TocTrackNumberPlurial" xml:space="preserve"><value>{0}条轨道</value></data>
+  <data name="LibRefColumnBuildDate" xml:space="preserve"><value>构建日期</value></data>
+  <data name="TocColumnSizeInSectors" xml:space="preserve"><value>大小(扇区)</value></data>
+  <data name="LibRefNumberPlurial" xml:space="preserve"><value>{0}个库</value></data>
+  </root>
