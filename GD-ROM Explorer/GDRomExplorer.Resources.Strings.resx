@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="DiscViewOpenerButtonOpen" xml:space="preserve"><value>打开</value></data>
+  <data name="NaomiEncryptDecryptToolSfdDecTitle" xml:space="preserve"><value>将解密的Naomi二进制文件另存为...</value></data>
+  <data name="ToolTipDirectories" xml:space="preserve"><value>文件夹</value></data>
+  <data name="ContextMenuItemGenerateSortFile" xml:space="preserve"><value>生成排序文件</value></data>
+  <data name="MsgBoxImageOpenerBadFileExtensionErrorWithFormat" xml:space="preserve"><value>扩展名"{0}" 无效.</value></data>
+  <data name="FileExtractorSubTitle" xml:space="preserve"><value>正在提取文件</value></data>
+  <data name="GDEmuExporterBinaryPatcherHint" xml:space="preserve"><value>应用补丁...</value></data>
+  <data name="SettingsInfoPathTable" xml:space="preserve"><value>计算路径表而不是解析它提高了兼容性.</value></data>
+  <data name="MsgBoxGDEmuSettingsOutputPathMissing" xml:space="preserve"><value>选择一个输出文件夹.</value></data>
+  <data name="StatusLabelImageLoaded" xml:space="preserve"><value>镜像加载成功.</value></data>
+  <data name="SortFileOptionsHint" xml:space="preserve"><value>文件将首先以最高权重(最低 LBA，即磁盘中心)最低最后排序。如果您计划添加要位于磁盘最外部的文件，您可以更改最低权重</value></data>
+  <data name="NaomiEncryptDecryptToolOfdDecTitle" xml:space="preserve"><value>选择要解密的Naomi二进制文件...</value></data>
+  <data name="NaomiEncryptDecryptToolOfdDecFilter" xml:space="preserve"><value>加密二进制文件|*.bin|加密数据文件|*.dat|所有文件|*.*</value></data>
+  <data name="DiscViewExplorerGroupLabelWithFormat" xml:space="preserve"><value>软件名称:{0}</value></data>
+  <data name="DESKeyFormButtonLabelEncrypt" xml:space="preserve"><value>加密</value></data>
+  <data name="SfdSortFileTitle" xml:space="preserve"><value>将排序文件另存为...</value></data>
+  <data name="NaomiEncryptDecryptToolOfdEncFilter" xml:space="preserve"><value>加密数据文件|*.dat|加密二进制文件|*.bin|所有文件|*.*</value></data>
+  <data name="NaomiEncryptDecryptToolSfdDecFilter" xml:space="preserve"><value>数据文件|*.dat|二进制文件|*.bin|所有文件|*.*</value></data>
+  <data name="MsgBoxCueCreatorError" xml:space="preserve"><value>创建Cue表时出错</value></data>
+  <data name="MsgBoxCueCreatorTitle" xml:space="preserve"><value>CUE表创建器</value></data>
+  <data name="DiscViewListColumnModifiedDate" xml:space="preserve"><value>已修改</value></data>
+  <data name="DESDescriptorTypeName" xml:space="preserve"><value>DES解密</value></data>
+  <data name="MsgBoxInitialProgramOpenerSuccessWithFormat" xml:space="preserve"><value>{0}文件已成功读取.</value></data>
+  <data name="DiscViewOpenerFileDialogTitle" xml:space="preserve"><value>打开GDROM镜像文件...</value></data>
+  <data name="ContextMenuItemExportForGDEmu" xml:space="preserve"><value>GDEMU导出...</value></data>
+  <data name="OfdConvertGddaFilter" xml:space="preserve"><value>原始音频文件|*.raw|所有文件|*.*</value></data>
+  <data name="DiscViewOpenerButtonClose" xml:space="preserve"><value>关闭</value></data>
+  <data name="InvalidDateTimeText" xml:space="preserve"><value>N/A</value></data>
+  <data name="GDEmuExporterTitle" xml:space="preserve"><value>GDI到GDEMU导出器</value></data>
+  <data name="GDEmuExporterTypeName" xml:space="preserve"><value>导出</value></data>
+  <data name="SfdInitialProgramTitle" xml:space="preserve"><value>将初始程序文件另存为...</value></data>
+  <data name="SfdSortFileFilter" xml:space="preserve"><value>排序文件|*.str|文本文件|*.txt</value></data>
+  <data name="ToolTipFiles" xml:space="preserve"><value>文件</value></data>
+  <data name="MsgBoxImageOpenerFileNotFoundErrorWithFormat" xml:space="preserve"><value>文件"{0}"不存在.</value></data>
+  <data name="SettingsSaved" xml:space="preserve"><value>已保存设置!</value></data>
+  <data name="MsgBoxInitialProgramOpenerTitle" xml:space="preserve"><value>IP.BIN/IP0000.BIN文件打开器</value></data>
+  <data name="ContextMenuItemCreateCUE" xml:space="preserve"><value>创建CUE表</value></data>
+  <data name="DiscViewListColumnFileName" xml:space="preserve"><value>文件名</value></data>
+  <data name="DiscViewListColumnLBA" xml:space="preserve"><value>逻辑块地址</value></data>
+  <data name="FileScannerTitle" xml:space="preserve"><value>文件扫描器</value></data>
+  <data name="GDEmuExporterFileConflictQuestionContent" xml:space="preserve"><value>以下文件将在指定输出中被覆盖:
+{0}
+你想继续吗?</value></data>
+  <data name="DiscViewOpenerLabel" xml:space="preserve"><value>光盘镜像</value></data>
+  <data name="DESKeyFormButtonLabelDecrypt" xml:space="preserve"><value>破解</value></data>
+  <data name="MsgBoxInitialProgramExtractionSuccessWithFormat" xml:space="preserve"><value>{0}文件已成功提取.</value></data>
+  <data name="InitialProgramLoadingTitle" xml:space="preserve"><value>正在加载IP.BIN/IP0000.BIN文件</value></data>
+  <data name="DESDecryptorTitle" xml:space="preserve"><value>NAOMI破解器</value></data>
+  <data name="FileExtractorTitle" xml:space="preserve"><value>文件提取器</value></data>
+  <data name="FileExtractorTypeName" xml:space="preserve"><value>提取</value></data>
+  <data name="SfdCddaTitle" xml:space="preserve"><value>将CDDA文件另存为...</value></data>
+  <data name="MsgBoxInitialProgramExtractionTitle" xml:space="preserve"><value>初始化程序提取器</value></data>
+  <data name="ContextMenuItemExtract" xml:space="preserve"><value>提取{0}到...</value></data>
+  <data name="SfdCddaDefaultFileName" xml:space="preserve"><value>track.wav</value></data>
+  <data name="DiscViewOpenerButtonToolStripText" xml:space="preserve"><value>单击此处打开光盘镜像</value></data>
+  <data name="Raw2WavConverterSubTitle" xml:space="preserve"><value>转换GDDA到WAVE</value></data>
+  <data name="ContextMenuItemViewPvd" xml:space="preserve"><value>查看主卷描述符</value></data>
+  <data name="DESEncryptorSubTitle" xml:space="preserve"><value>加密文件</value></data>
+  <data name="SfdExtractTitle" xml:space="preserve"><value>提取到...</value></data>
+  <data name="ToolTipFileSizeWithFormat" xml:space="preserve"><value>大小:{0}</value></data>
+  <data name="MsgBoxToolStripMenuSelectedFiles" xml:space="preserve"><value>所选文件</value></data>
+  <data name="FileScannerTypeName" xml:space="preserve"><value>扫描器</value></data>
+  <data name="MsgBoxSortFileCreationSuccess" xml:space="preserve"><value>排序文件已成功创建.</value></data>
+  <data name="GDEmuExporterSubTitle" xml:space="preserve"><value>为GDEMU导出GDI文件</value></data>
+  <data name="DiscViewOpenerImageLoadingTitle" xml:space="preserve"><value>正在加载镜像文件</value></data>
+  <data name="OfdInitialProgramTitle" xml:space="preserve"><value>打开IP.BIN/IP0000.BIN文件</value></data>
+  <data name="StatusLabelImageError" xml:space="preserve"><value>无法打开镜像:{0}</value></data>
+  <data name="ContextMenuItemDecryptAndExtract" xml:space="preserve"><value>解密并提取{0}到...</value></data>
+  <data name="NaomiEncryptDecryptToolSfdEncTitle" xml:space="preserve"><value>将加密的Naomi二进制文件另存为...</value></data>
+  <data name="DESEncryptorTypeName" xml:space="preserve"><value>DES加密</value></data>
+  <data name="ToolTipInvalidFileIdentifier" xml:space="preserve"><value>文件名已更改为匹配d字符编码.</value></data>
+  <data name="FbdExtractFilesTitle" xml:space="preserve"><value>提取文件到...</value></data>
+  <data name="SfdInitialProgramFilter" xml:space="preserve"><value>二进制文件|*.bin|所有文件|*.*</value></data>
+  <data name="ContextMenuItemExtractIP" xml:space="preserve"><value>将初始程序作为文件({0})提取到...</value></data>
+  <data name="EditDiscMenuItemName" xml:space="preserve"><value>光盘</value></data>
+  <data name="DiscViewOpenerUnknownError" xml:space="preserve"><value>发生未知错误</value></data>
+  <data name="GDEmuExporterDiscSectorEncoderHint" xml:space="preserve"><value>生成EDC和ECC数据...</value></data>
+  <data name="OfdInitialProgramFilter" xml:space="preserve"><value>二进制文件|*.bin|所有文件|*.*</value></data>
+  <data name="GDEmuExporterFileConflictQuestionTitle" xml:space="preserve"><value>文件冲突</value></data>
+  <data name="ContextMenuItemExtractContent" xml:space="preserve"><value>提取{0}的内容到...</value></data>
+  <data name="DiscViewListColumnSizeInBytes" xml:space="preserve"><value>大小 (字节)</value></data>
+  <data name="DiscViewNoDiscTitle" xml:space="preserve"><value>N/A</value></data>
+  <data name="GoToBlogLinkTitle" xml:space="preserve"><value>访问我的博客</value></data>
+  <data name="MsgBoxInitialProgramOpenerErrorWithFormat" xml:space="preserve"><value>无法打开文件:{0}</value></data>
+  <data name="DiscViewOpenerNoFileSystemError" xml:space="preserve"><value>未找到有效的文件系统</value></data>
+  <data name="ContextMenuItemViewIP" xml:space="preserve"><value>查看初始程序</value></data>
+  <data name="Raw2WavConverterTypeName" xml:space="preserve"><value>音频转换</value></data>
+  <data name="MsgBoxSortFileCreationTitle" xml:space="preserve"><value>排序文件创建器</value></data>
+  <data name="MsgBoxSortFileCreationError" xml:space="preserve"><value>创建排序文件时出错.</value></data>
+  <data name="DESEncryptorTitle" xml:space="preserve"><value>NAOMI加密器</value></data>
+  <data name="ToolTipDirectoryContentWithFormat" xml:space="preserve"><value>包含: {0} {1}, {2} {3}</value></data>
+  <data name="DiscViewOpenerImageLoadingMessage" xml:space="preserve"><value>加载镜像内容时请稍候...</value></data>
+  <data name="MsgBoxAudioConverterTitle" xml:space="preserve"><value>音频转换器</value></data>
+  <data name="MsgBoxAudioConverterError" xml:space="preserve"><value>没有音轨无法转换.</value></data>
+  <data name="MsgBoxInitialProgramExtractionErrorWithFormat" xml:space="preserve"><value>解压{0}文件时出错.</value></data>
+  <data name="MsgBoxCueCreatorSuccess" xml:space="preserve"><value>Cue文件已成功创建.</value></data>
+  <data name="SfdCddaFilter" xml:space="preserve"><value>WAVE文件|*.wav|所有文件|*.*</value></data>
+  <data name="DESDecryptorSubTitle" xml:space="preserve"><value>解密文件</value></data>
+  <data name="ToolTipFile" xml:space="preserve"><value>文件</value></data>
+  <data name="SfdExtractFilter" xml:space="preserve"><value>所有文件|*.*</value></data>
+  <data name="MsgBoxGDEmuSettingsImageMissing" xml:space="preserve"><value>选择一个GDI文件.</value></data>
+  <data name="FileScannerSubTitle" xml:space="preserve"><value>正在扫描文件</value></data>
+  <data name="InitialProgramLoadingMessage" xml:space="preserve"><value>加载文件时请稍候...</value></data>
+  <data name="MsgBoxAudioConverterNoTrackWarning" xml:space="preserve"><value>没有音频轨道可转换,是否有轨道缺失?</value></data>
+  <data name="DESKeyFormButtonLabelExtractAndDecrypt" xml:space="preserve"><value>提取和解密</value></data>
+  <data name="StatusLabelImageNotLoaded" xml:space="preserve"><value>未加载镜像</value></data>
+  <data name="NaomiEncryptDecryptToolOfdEncTitle" xml:space="preserve"><value>选择要加密的Naomi二进制文件...</value></data>
+  <data name="DiscViewOpenerInvalidInitialProgram" xml:space="preserve"><value>引导扇区包含无效IP({0})</value></data>
+  <data name="OfdConvertGddaTitle" xml:space="preserve"><value>选择要转换的GDDA文件...</value></data>
+  <data name="SfdCueSheetTitle" xml:space="preserve"><value>保存CUE (*.cue)</value></data>
+  <data name="NaomiEncryptDecryptToolSfdEncFilter" xml:space="preserve"><value>二进制文件|*.bin|数据文件|*.dat|所有文件|*.*</value></data>
+  <data name="EditSelectionMenuItemName" xml:space="preserve"><value>选择</value></data>
+  <data name="SfdCueSheetFilter" xml:space="preserve"><value>cue表|*.cue|所有文件|*.*</value></data>
+  <data name="ToolTipDirectory" xml:space="preserve"><value>文件夹</value></data>
+  <data name="Raw2WavConverterTitle" xml:space="preserve"><value>音频转换器</value></data>
+  <data name="FbdConvertGddaTitle" xml:space="preserve"><value>转换GDDA到...</value></data>
+  <data name="ContextMenuItemConvertGDDA" xml:space="preserve"><value>转换GDDA...</value></data>
+  <data name="MsgBoxImageOpenerTitle" xml:space="preserve"><value>镜像打开器</value></data>
+  <data name="ContextMenuItemConvertAudio" xml:space="preserve"><value>将{0}转换为wave...</value></data>
+  <data name="DiscViewListColumnSize" xml:space="preserve"><value>大小</value></data>
+  <data name="ToolTipMainBinaryWithFormat" xml:space="preserve"><value>{0}(主要的二进制)</value></data>
+  </root>

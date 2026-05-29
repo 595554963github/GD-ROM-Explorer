@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>GD-ROM Explorer</AssemblyName>
+    <RootNamespace>GDRomExplorer</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+    <LangVersion>11.0</LangVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <Configurations>Release</Configurations>
+    <NoWarn>CA1416;MSB3825;CS0219;CS0649</NoWarn>
+    <GenerateResourceWarnOnBinaryFormatterUse>false</GenerateResourceWarnOnBinaryFormatterUse>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ImageReader\ImageReader.csproj" />
+    <ProjectReference Include="..\SEGATools\SEGATools.csproj" />
+    <ProjectReference Include="..\BIN\BIN.csproj" />
+    <ProjectReference Include="..\CDI\CDI.csproj" />
+    <ProjectReference Include="..\GDI\GDI.csproj" />
+    <ProjectReference Include="..\ISO9660\ISO9660.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="log4net" Version="2.0.17" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="GDRomExplorer.Resources.Strings.resx">
+      <LogicalName>GDRomExplorer.Resources.Strings.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Properties.Resources.resx">
+      <LogicalName>GDRomExplorer.Properties.Resources.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.FormAbout.resx">
+      <LogicalName>GDRomExplorer.Forms.FormAbout.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.FormGdda.resx">
+      <LogicalName>GDRomExplorer.Forms.FormGdda.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.FormGDEmuExportSettings.resx">
+      <LogicalName>GDRomExplorer.Forms.FormGDEmuExportSettings.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.GDRomExplorerForm.resx">
+      <LogicalName>GDRomExplorer.Forms.GDRomExplorerForm.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.FormProcess.resx">
+      <LogicalName>GDRomExplorer.Forms.FormProcess.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.Forms.FormPrimaryVolumeDescriptor.resx">
+      <LogicalName>GDRomExplorer.Forms.FormPrimaryVolumeDescriptor.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.UserControls.DiscViewExplorer.resx">
+      <LogicalName>GDRomExplorer.UserControls.DiscViewExplorer.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GDRomExplorer.UserControls.GDEmuExportSettings.resx">
+      <LogicalName>GDRomExplorer.UserControls.GDEmuExportSettings.resources</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

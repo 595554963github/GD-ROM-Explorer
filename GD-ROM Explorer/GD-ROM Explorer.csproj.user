@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="GDRomExplorer.Forms\FormAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormAudioConversionSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormGdda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormGDEmuExportSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormGetDESKey.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormInitialProgram.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormLoading.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormPrimaryVolumeDescriptor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormProcess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\FormSortFileOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.Forms\GDRomExplorerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\DiscViewExplorer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\DiscViewOpener.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\GDDAConverterTool.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\GDEmuExportSettings.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\InitialProgramOpener.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\NaomiEncryptDecryptTool.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="GDRomExplorer.UserControls\PrimaryVolumeDescriptorViewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
