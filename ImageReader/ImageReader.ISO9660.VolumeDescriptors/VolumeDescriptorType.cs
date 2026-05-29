@@ -1,0 +1,10 @@
+namespace ImageReader.ISO9660.VolumeDescriptors;
+
+public enum VolumeDescriptorType : byte
+{
+	BOOT_RECORD = 0,
+	PRIMARY_VOLUME_DESCRIPTOR = 1,
+	SUPPLEMENTARY_VOLUME_DESCRIPTOR = 2,
+	VOLUME_PARTITION_DESCRIPTOR = 3,
+	VOLUME_DESCRIPTION_SET_TERMINATOR = byte.MaxValue
+}

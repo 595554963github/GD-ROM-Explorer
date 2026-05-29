@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>BIN</AssemblyName>
+    <RootNamespace>GDRomExplorer.ImageFileFormat.BIN</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+    <LangVersion>11.0</LangVersion>
+    <Configurations>Release</Configurations>
+    <NoWarn>CA1416</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ImageReader\ImageReader.csproj" />
+    <ProjectReference Include="..\SEGATools\SEGATools.csproj" />
+  </ItemGroup>
+</Project>
